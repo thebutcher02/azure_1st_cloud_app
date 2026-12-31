@@ -1,0 +1,20 @@
+name: Test pull request
+
+on:
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Test page content
+        run: |
+          grep -q "Hello from my first cloud proje" index.html
+          grep -q "hHello from my first cloud proje" index.html
+          
