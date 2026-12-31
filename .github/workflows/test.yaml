@@ -15,5 +15,6 @@ jobs:
         uses: actions/checkout@v4
       - name: Test page content
         run: |
-          grep -q "hey" index.html
-          grep -q "hi" index.html
+          grep -q "Hello from my first cloud proje" index.html
+          grep -q "hHello from my first cloud proje" index.html
+          
